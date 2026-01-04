@@ -1,0 +1,10 @@
+demo gpt3
+Universitas ini sangat bagus, fasilitasnya lengkap dan dosennya berkualitas,Buatlah 3 pendapat yang secara semantik berada DI ANTARA A dan B (mengekspresikan sentimen netral atau campuran).
+
+
+demo EDA
+ This research discusses text data augmentation methods
+ The movie was really good
+
+ demoTA
+ 
